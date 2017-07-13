@@ -4,26 +4,21 @@ On the other hand, there are dangers in compartmentalizing responsibility too fa
 
 My suggestion, then, is that two people be assigned to each major project role: One primary, and one secondary. Responsibility rests mainly with the primary occupier of a role, but the primary and secondary together are responsible for making sure that the secondary is ready to take over if needed.
 
-Suggested roles
-
+Suggested roles 
 Here are some typical roles in a software project. Some may be split or combined, and others might be added. The important thing is just to make sure that, one way or another, all the major tasks are covered in some way.
 
-**Manager**
-
+**Manager** 
 The project manager is chiefly responsible for the project schedule (and, in an industrial setting, the budget). The manager does not need to be the "boss", though in industry it often works that way. The key thing the manager needs to be paying attention to, throughout the project, is the project plan and how actual progress compares to the plan.
 
-**System architect**
-
+**System architect** 
 The system architect is responsible for understanding the overall structure of the software system: How it is divided into parts, and how the parts fit together. A good, modular system design allows most developers to think just about their own part, most of the time. The architect is constantly keeping an eye on the bigger picture of how things fit together.
 
 If the project manager and system architect are different people, then they will need to communicate regularly. In a sense, the manager is always looking at how pieces of the development process fit together, and the system architect is always looking at how pieces of the software system fit together, and any disruption in one is certain to affect the other.
 
-**Requirements analyst**
-
+**Requirements analyst** 
 The requirements analyst is responsible for understanding and communicating the system requirements. The system requirements define, as precisely as possible, the functional behavior and qualities (e.g., performance, ease of use, etc.) that a system must have. The requirements analyst is responsible for identifying the system stakeholders, eliciting requirements, establishing priorities among requirements, and documenting them in a way that is access able to the key stakeholders. Note that this does not mean that the analyst makes the decisions about what should be requirements and their relative priorities, rather he/she determines these in collaboration with the stakeholders including other team members.
 
-Quality control
-
+Quality control 
 Someone needs to be making sure, all through the project, that quality goals are likely to be met. This might include producing a good integration and test plan and making sure it is executed, managing design and code inspections during development, requiring good unit test suites with each module, etc.
 
 The role of quality control is a good illustration of the difference between taking responsibility for some important aspect of system development, and doing all the work associated with that aspect. For example, suppose the quality plan includes insisting that each newly developed or modified module be accompanied by a good unit test suite. That doesn't mean the person primarily responsible for quality control writes all the unit test cases or even inspects them. It is more likely to mean that they establish (in consultation with the team) standard practices and expectations for producing and reviewing unit test suites.
