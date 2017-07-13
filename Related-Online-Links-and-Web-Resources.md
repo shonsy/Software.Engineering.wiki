@@ -4,41 +4,41 @@
 [3)Google Directory - Computers > Software > Software Engineering.](http://www.google.com/Top/Computers/Software/Software_Engineering/)  
 Software Engineering < Programming Tools in the Yahoo! Directory:   http://dir.yahoo.com/Computers_and_Internet/Programming_and_Development/Tools/Software_Engineering/
 Software Engineering Sites:   http://www.erg.abdn.ac.uk/users/brant/sre/soft-eng.html 
-SEweb - Software Engineering Education Home Page:   http://tuvalu.cs.flinders.edu.au/seweb/se-ed/
-ACM Classic Books Series:   http://www.acm.org/classics/ 
+SEweb - Software Engineering Education Home Page:   http://tuvalu.cs.flinders.edu.au/seweb/se-ed/  
+ACM Classic Books Series:   http://www.acm.org/classics/  
 Teaching Software Engineering - Lessons from MIT, by Hal Abelson and Philip Greenspun:   http://philip.greenspun.com/teaching/teaching-software-engineering 
 NASA Software Engineering Home Page:   http://akao.larc.nasa.gov/dfc/swreng.html 
 Software Engineering Hotlist at Georgia Tech:   http://www.cc.gatech.edu/computing/SW_Eng/hotlist.html 
 IEEE Guide to the Software Engineering Body of Knowledge:   http://www.swebok.org/  
 
 The IEEE's Software Engineering Body of Knowledge categorizes the domain of software engineering. Available online, the document describes the generally ... 
-IEEE Technical Council on Software Engineering:   http://www.tcse.org
-EE/CS Mother Site:   http://www-ee.stanford.edu/soe/ieee/eesites.html
-The Software Engineering Laboratory (SEL):   http://fdd.gsfc.nasa.gov/seltext.html
-CMU Software Engineering Institute:   http://www.sei.cmu.edu
-Brad Appleton's Software Engineering Links:   http://www.cmcrossroads.com/bradapp/links/swe-links.html
-Software Engineering Research Links:   http://people.engr.ncsu.edu/txie/seresearchlinks.html 
+IEEE Technical Council on Software Engineering:   http://www.tcse.org 
+EE/CS Mother Site:   http://www-ee.stanford.edu/soe/ieee/eesites.html 
+The Software Engineering Laboratory (SEL):   http://fdd.gsfc.nasa.gov/seltext.html 
+CMU Software Engineering Institute:   http://www.sei.cmu.edu 
+Brad Appleton's Software Engineering Links:   http://www.cmcrossroads.com/bradapp/links/swe-links.html 
+Software Engineering Research Links:   http://people.engr.ncsu.edu/txie/seresearchlinks.html  
 by Tao Xie,   links to research on software engineering; 
-Check also   Software Engineering Academic Genealogy - by Tao Xie:   http://www.csc.ncsu.edu/faculty/xie/sefamily.htm
-Software Engineering Proverbs, collected by Tom Van Vleck:   http://www.multicians.org/thvv/proverbs.html 
+Check also   Software Engineering Academic Genealogy - by Tao Xie:   http://www.csc.ncsu.edu/faculty/xie/sefamily.htm 
+Software Engineering Proverbs, collected by Tom Van Vleck:   http://www.multicians.org/thvv/proverbs.html  
 Stories about software engineering practices and lessons: Collected graffiti.
 Software Engineering Readings (from comp.software-eng):   http://www.qucis.queensu.ca/Software-Engineering/reading.html
-Software Engineering Resources:   http://www.chris-lott.org/resources/ 
-This page offers a collection of various software engineering resources, including style guides, metrics programs, bibliographies, and free software. ...
+Software Engineering Resources:   http://www.chris-lott.org/resources/  
+This page offers a collection of various software engineering resources, including style guides, metrics programs, bibliographies, and free software. ... 
 ASQ: Publications: Software Quality Professional:   http://www.asq.org/pub/sqp/past/vol4_issue2/resource.html 
-Book reviews for quality software development.
-SERC Technical Reports:   http://www.cs.purdue.edu/tech-reports/serc-orders.html
+Book reviews for quality software development. 
+SERC Technical Reports:   http://www.cs.purdue.edu/tech-reports/serc-orders.html 
 Blog on Software Engineering:   http://egb.blogspot.com/ 
 This blog focuses on the art and the science of engineering software-intensive systems.
 Software Engineering Index:   http://www.faqs.org/faqs/software-eng/ 
 Subject: Comp.software-eng FAQ (Part 0): periodic postings and archives ... Subject: comp.software.testing Frequently Asked Questions (FAQ) ...
-Software Engineering Conferences:   http://people.engr.ncsu.edu/txie/seconferences.htm
-Software Engineering Code of Ethics and Professional Practices:   http://www.acm.org/about/se-code
-2.   Unified Modeling Language (UML)
-OMG UML Website:   http://www.uml.org
-Introduction to UML:   http://www.omg.org/gettingstarted/what_is_uml.htm
-Practical UML: A Hands-On Introduction for Developers:   http://bdn.borland.com/article/0,1410,31863,00.html
-3.   Software Lifecycle Methods
+Software Engineering Conferences:   http://people.engr.ncsu.edu/txie/seconferences.htm 
+Software Engineering Code of Ethics and Professional Practices:   http://www.acm.org/about/se-code 
+### 2.   Unified Modeling Language (UML)
+OMG UML Website:   http://www.uml.org 
+Introduction to UML:   http://www.omg.org/gettingstarted/what_is_uml.htm 
+Practical UML: A Hands-On Introduction for Developers:   http://bdn.borland.com/article/0,1410,31863,00.html 
+### 3.   Software Lifecycle Methods
 "The Demise of the Waterfall Model Is Imminent" and Other Urban Myths, by Phillip A. Laplante and Colin J. Neill:   http://acmqueue.com/modules.php?name=Content&pa=showpage&pid=110 
 An interesting article about how software pracitioners actually practice software engineering.
 Software Engineering Methodologies:   http://infolab.stanford.edu/~burback/watersluice/watersluice.html 
