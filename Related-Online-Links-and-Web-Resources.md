@@ -3,14 +3,15 @@ Software engineering - Wikipedia, the free encyclopedia:   http://en.wikipedia.o
 Webliography Software Engineering:   http://info.umuc.edu/~skerby/help/wbib_swe.htm  
 Google Directory - Computers > Software > Software Engineering:   http://www.google.com/Top/Computers/Software/Software_Engineering/ 
 Software Engineering < Programming Tools in the Yahoo! Directory:   http://dir.yahoo.com/Computers_and_Internet/Programming_and_Development/Tools/Software_Engineering/
-Software Engineering Sites:   http://www.erg.abdn.ac.uk/users/brant/sre/soft-eng.html
+Software Engineering Sites:   http://www.erg.abdn.ac.uk/users/brant/sre/soft-eng.html 
 SEweb - Software Engineering Education Home Page:   http://tuvalu.cs.flinders.edu.au/seweb/se-ed/
-ACM Classic Books Series:   http://www.acm.org/classics/
-Teaching Software Engineering - Lessons from MIT, by Hal Abelson and Philip Greenspun:   http://philip.greenspun.com/teaching/teaching-software-engineering
-NASA Software Engineering Home Page:   http://akao.larc.nasa.gov/dfc/swreng.html
-Software Engineering Hotlist at Georgia Tech:   http://www.cc.gatech.edu/computing/SW_Eng/hotlist.html
-IEEE Guide to the Software Engineering Body of Knowledge:   http://www.swebok.org/ 
-The IEEE's Software Engineering Body of Knowledge categorizes the domain of software engineering. Available online, the document describes the generally ...
+ACM Classic Books Series:   http://www.acm.org/classics/ 
+Teaching Software Engineering - Lessons from MIT, by Hal Abelson and Philip Greenspun:   http://philip.greenspun.com/teaching/teaching-software-engineering 
+NASA Software Engineering Home Page:   http://akao.larc.nasa.gov/dfc/swreng.html 
+Software Engineering Hotlist at Georgia Tech:   http://www.cc.gatech.edu/computing/SW_Eng/hotlist.html 
+IEEE Guide to the Software Engineering Body of Knowledge:   http://www.swebok.org/  
+
+The IEEE's Software Engineering Body of Knowledge categorizes the domain of software engineering. Available online, the document describes the generally ... 
 IEEE Technical Council on Software Engineering:   http://www.tcse.org
 EE/CS Mother Site:   http://www-ee.stanford.edu/soe/ieee/eesites.html
 The Software Engineering Laboratory (SEL):   http://fdd.gsfc.nasa.gov/seltext.html
