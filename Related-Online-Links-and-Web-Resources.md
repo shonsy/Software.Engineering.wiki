@@ -1,7 +1,7 @@
 ### 1.   General Software Engineering Websites  
-[1)Software engineering - Wikipedia, the free encyclopedia.](http://en.wikipedia.org/wiki/Software_engineering)   
-[2)Webliography Software Engineering](http://info.umuc.edu/~skerby/help/wbib_swe.htm)    
-[3)Google Directory - Computers > Software > Software Engineering.](http://www.google.com/Top/Computers/Software/Software_Engineering/)  
+[1) Software engineering - Wikipedia, the free encyclopedia.](http://en.wikipedia.org/wiki/Software_engineering)   
+[2) Webliography Software Engineering](http://info.umuc.edu/~skerby/help/wbib_swe.htm)    
+[3) Google Directory - Computers > Software > Software Engineering.](http://www.google.com/Top/Computers/Software/Software_Engineering/)  
 Software Engineering < Programming Tools in the Yahoo! Directory:   http://dir.yahoo.com/Computers_and_Internet/Programming_and_Development/Tools/Software_Engineering/
 Software Engineering Sites:   http://www.erg.abdn.ac.uk/users/brant/sre/soft-eng.html 
 SEweb - Software Engineering Education Home Page:   http://tuvalu.cs.flinders.edu.au/seweb/se-ed/  
